@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+_review/
+_reference/
+.clawsgo/
+docs/.jjw-asset-review.xlsx
+图片素材/
+public/art/*.png
+docs/showcase/*.png

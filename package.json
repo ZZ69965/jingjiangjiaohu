@@ -1,0 +1,38 @@
+{
+  "name": "jingjiang-prince-mansion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "靖江王府互动画卷：从门前长街进入桂林舆图与王府分区场景。",
+  "homepage": "https://zz69965.github.io/jingjiangjiaohu/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZZ69965/jingjiangjiaohu.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZZ69965/jingjiangjiaohu/issues"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "npm run verify:assets && tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 0.0.0.0",
+    "verify:assets": "node --experimental-strip-types scripts/verify-assets.mjs",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "pixi.js": "8.23.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "typescript": "5.9.3",
+    "vite": "^7.3.8"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
