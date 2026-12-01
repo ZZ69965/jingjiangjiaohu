@@ -23,6 +23,7 @@ export default function PixiArtwork({ src, alt }: PixiArtworkProps) {
     if (!host) return;
 
     let disposed = false;
+    let initialized = false;
     let app: Application | null = null;
     let sprite: Sprite | null = null;
     let observer: ResizeObserver | null = null;
@@ -75,6 +76,7 @@ export default function PixiArtwork({ src, alt }: PixiArtworkProps) {
           instance.destroy(true);
           return;
         }
+        initialized = true;
 
         instance.canvas.className = 'pixi-canvas';
         instance.canvas.setAttribute('aria-hidden', 'true');
@@ -166,7 +168,7 @@ export default function PixiArtwork({ src, alt }: PixiArtworkProps) {
       disposed = true;
       removePointerListeners?.();
       observer?.disconnect();
-      if (app) {
+      if (app && initialized) {
         if (host.contains(app.canvas)) host.removeChild(app.canvas);
         app.destroy(true, { children: true });
       }
