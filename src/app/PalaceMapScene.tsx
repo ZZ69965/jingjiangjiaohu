@@ -76,7 +76,7 @@ export default function PalaceMapScene({ onBack, onVisit }: PalaceMapSceneProps)
           <span aria-hidden="true">←</span>
           回桂林舆图
         </button>
-        <span className="palace-topbar-chapter">王府纵览 · 七处可游</span>
+        <span className="palace-topbar-chapter">王府纵览 · 六处可游</span>
       </header>
 
       <aside className="palace-map-copy">
@@ -87,7 +87,7 @@ export default function PalaceMapScene({ onBack, onVisit }: PalaceMapSceneProps)
           府在画中
         </h1>
         <p className="palace-map-intro">
-          从府门沿中轴向北，穿过承运门与承运殿，转入寝宫、后苑，最后登独秀峰。
+          从府门沿中轴向北，经承运殿转入寝宫、后苑，最后登独秀峰。
         </p>
 
         <div className="active-map-copy" aria-live="polite">
@@ -130,7 +130,7 @@ export default function PalaceMapScene({ onBack, onVisit }: PalaceMapSceneProps)
             <img
               className={`palace-map-art ${imageReady ? 'is-ready' : ''}`}
               src={artworkUrl(ARTWORK.palaceMap)}
-              alt="靖江王府纵览舆图，自南向北依次为王府大门、承运门、承运殿、寝宫、后苑与独秀峰"
+              alt="靖江王府纵览舆图，自南向北依次为王府大门、承运殿、寝宫、后苑与独秀峰"
               draggable="false"
               onLoad={() => setImageReady(true)}
               onError={() => {

@@ -3,18 +3,16 @@ export const ARTWORK = {
   palaceGate: '/art/palace-gate.webp',
   guilinMap: '/art/guilin-map.webp',
   palaceMap: '/art/palace-map.webp',
-  innerGate: '/art/inner-gate.webp',
   chengyunHall: '/art/chengyun-hall.webp',
   bedchamberExterior: '/art/bedchamber-exterior.webp',
   bedchamberInterior: '/art/bedchamber-interior.webp',
-  gardenPavilion: '/art/garden-pavilion.webp',
+  rearGarden: '/art/rear-garden.webp',
   mountainAscent: '/art/mountain-ascent.webp',
   summitTerrace: '/art/summit-terrace.webp',
 } as const;
 
 export type LocationId =
   | 'palace-gate'
-  | 'inner-gate'
   | 'chengyun-hall'
   | 'bedchamber'
   | 'rear-garden'
@@ -22,7 +20,6 @@ export type LocationId =
 
 export type MapSpotId =
   | 'map-palace-gate'
-  | 'map-inner-gate'
   | 'map-chengyun-hall'
   | 'map-bedchamber'
   | 'map-rear-garden'
@@ -92,29 +89,8 @@ export const LOCATIONS: readonly Location[] = [
     ],
   },
   {
-    id: 'inner-gate',
-    numeral: '二',
-    name: '承运门',
-    subtitle: '礼序之门',
-    chapter: '中轴纵深',
-    summary: '前朝门户连接庭院与正殿，沿石阶与中轴继续向内。',
-    scenes: [
-      {
-        id: 'inner-gate',
-        tabLabel: '门庭',
-        title: '承运门',
-        eyebrow: '前朝 · 门庭',
-        art: ARTWORK.innerGate,
-        alt: '承运门正面，黄瓦红墙，中央门洞通向王府深处',
-        description:
-          '门庭稳稳落在中轴线上，两侧花木与灯亭收束视线，引导来客向承运殿行进。',
-        note: '门额与空间关系为画面示意。',
-      },
-    ],
-  },
-  {
     id: 'chengyun-hall',
-    numeral: '三',
+    numeral: '二',
     name: '承运殿',
     subtitle: '正殿气象',
     chapter: '前朝正殿',
@@ -135,7 +111,7 @@ export const LOCATIONS: readonly Location[] = [
   },
   {
     id: 'bedchamber',
-    numeral: '四',
+    numeral: '三',
     name: '寝宫',
     subtitle: '内廷起居',
     chapter: '由外入内',
@@ -174,28 +150,28 @@ export const LOCATIONS: readonly Location[] = [
   },
   {
     id: 'rear-garden',
-    numeral: '五',
+    numeral: '四',
     name: '后苑',
-    subtitle: '山亭花木',
+    subtitle: '池亭桥影',
     chapter: '园林一隅',
-    summary: '绕过殿宇，园林以亭台、花木和远山重新组织视线。',
+    summary: '绕过殿宇，池水、拱桥与临水亭台在花木和远山之间铺开。',
     scenes: [
       {
         id: 'rear-garden',
         tabLabel: '后苑',
-        title: '后苑亭台',
-        eyebrow: '后苑 · 山园',
-        art: ARTWORK.gardenPavilion,
-        alt: '后苑中的彩绘亭子，远处是层叠青山，近处花木围合石阶',
+        title: '后苑池亭',
+        eyebrow: '后苑 · 池园',
+        art: ARTWORK.rearGarden,
+        alt: '后苑池园，临水亭台、白色拱桥、曲折石栏与睡莲倒映在碧水之中',
         description:
-          '亭子立在视线尽头，四周花木与山色层层退远。这里适合停下脚步，细看檐角与园林构图。',
+          '曲桥贴水，拱桥跨过池面，临水亭台在花木与山色之间收住视线。这里适合停下脚步，细看倒影与园林层次。',
         note: '可拖动画面、滚轮或双指缩放细看。',
       },
     ],
   },
   {
     id: 'mountain',
-    numeral: '六',
+    numeral: '五',
     name: '独秀峰',
     subtitle: '登临望城',
     chapter: '山在府中',
@@ -247,15 +223,6 @@ export const MAP_SPOTS: readonly MapSpot[] = [
     sceneIndex: 0,
     x: 0.5,
     y: 0.923,
-    labelSide: 'right',
-  },
-  {
-    id: 'map-inner-gate',
-    label: '承运门',
-    locationId: 'inner-gate',
-    sceneIndex: 0,
-    x: 0.5,
-    y: 0.474,
     labelSide: 'right',
   },
   {

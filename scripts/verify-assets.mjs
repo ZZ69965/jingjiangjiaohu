@@ -51,7 +51,7 @@ for (const [name, publicPath] of Object.entries(ARTWORK)) {
 
   const header = await readFile(filePath);
   const { width, height } = readWebpDimensions(header);
-  if (width < 1000 || height < 700) {
+  if (width < 1000 || height < 520) {
     throw new Error(`Artwork "${name}" dimensions are too small: ${width}x${height}`);
   }
   count += 1;

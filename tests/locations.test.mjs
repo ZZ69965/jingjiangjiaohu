@@ -16,7 +16,9 @@ test('all artwork keys point to public art paths', () => {
 
 test('locations and scenes have stable unique ids', () => {
   const locationIds = LOCATIONS.map((location) => location.id);
+  assert.equal(LOCATIONS.length, 5);
   assert.equal(new Set(locationIds).size, locationIds.length);
+  assert.ok(!locationIds.includes('inner-gate'));
   for (const location of LOCATIONS) {
     assert.ok(location.name);
     assert.ok(location.chapter);
@@ -31,6 +33,7 @@ test('locations and scenes have stable unique ids', () => {
 
 test('palace map spots stay inside the image and resolve to a scene', () => {
   const spotIds = MAP_SPOTS.map((spot) => spot.id);
+  assert.equal(MAP_SPOTS.length, 6);
   assert.equal(new Set(spotIds).size, spotIds.length);
   for (const spot of MAP_SPOTS) {
     assert.ok(spot.x >= 0 && spot.x <= 1, `${spot.id} x is outside the image`);
@@ -38,6 +41,13 @@ test('palace map spots stay inside the image and resolve to a scene', () => {
     const location = getLocation(spot.locationId);
     assert.ok(location.scenes[spot.sceneIndex], `${spot.id} points to a missing scene`);
   }
+});
+
+test('rear garden uses the replacement pond artwork', () => {
+  const rearGarden = getLocation('rear-garden');
+  assert.equal(rearGarden.scenes[0].art, ARTWORK.rearGarden);
+  assert.match(ARTWORK.rearGarden, /rear-garden\.webp$/);
+  assert.equal('innerGate' in ARTWORK, false);
 });
 
 test('bedchamber and mountain contain their requested second scenes', () => {

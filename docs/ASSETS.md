@@ -1,6 +1,6 @@
 # 美术资源映射
 
-运行时资源位于 `public/art/`。原始 PNG 保留在本地 `图片素材/`，公开仓库只提交经过画质转换的 WebP 文件，避免首次访问与 Pages 部署传输约 45 MB 的候选原稿。
+运行时资源位于 `public/art/`。原始 PNG/JPG 保留在本地 `图片素材/`，公开仓库只提交经过画质转换的 WebP 文件，避免首次访问与 Pages 部署传输约 45 MB 的候选原稿。
 
 | 运行时文件 | 原始文件 | 尺寸 | 用途 |
 | --- | --- | --- | --- |
@@ -8,11 +8,10 @@
 | `palace-gate.webp` | `QQ图片20261130150217.png` | 1280×720 | 王府大门 |
 | `guilin-map.webp` | `QQ图片20261130145708.png` | 1280×720 | 桂林大地图 |
 | `palace-map.webp` | `QQ图片20261130150202.png` | 1024×1536 | 王府分区地图 |
-| `inner-gate.webp` | `QQ图片20261130145728.png` | 1280×720 | 承运门 |
 | `chengyun-hall.webp` | `QQ图片20261130145725.png` | 1280×720 | 承运殿 |
 | `bedchamber-exterior.webp` | `QQ图片20261130145713.png` | 1280×720 | 寝宫外景 |
 | `bedchamber-interior.webp` | `QQ图片20261130150133.png` | 1280×720 | 寝宫内景 |
-| `garden-pavilion.webp` | `QQ图片20261130145717.png` | 1280×720 | 后苑亭台 |
+| `rear-garden.webp` | `Cache_11d4f58c0759da2.jpg` | 1280×551 | 后苑池亭 |
 | `mountain-ascent.webp` | `QQ图片20261130145720.png` | 1280×720 | 独秀峰登山景 |
 | `summit-terrace.webp` | `QQ图片20261130150206.png` | 1280×720 | 峰顶亭台 |
 
